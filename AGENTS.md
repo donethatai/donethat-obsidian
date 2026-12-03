@@ -19,3 +19,9 @@ Checks: `npm run typecheck`, `npm run lint` (the Obsidian community scanner's ru
 Settings: the tab has both `getSettingDefinitions()` (Obsidian 1.13 and later, and the settings search) and `display()` (older versions). Both take their names and descriptions from `LABELS` and store through `setSetting()`; change a setting in both.
 
 Releasing: bump `version` in `manifest.json` and `package.json`, add the version to `versions.json`, then push a tag equal to the version (no `v` prefix). The release workflow attaches `main.js` and `manifest.json`.
+
+## Minimal UI and copy
+Users have average IQ and a TikTok attention span. Things must just work; text overwhelms.
+- No helper sentences, disclaimers, warnings, tips or explanations in the UI unless strictly required. When in doubt, cut it.
+- Fewest words, fewest controls. If something needs explaining, fix the thing instead of adding text.
+
